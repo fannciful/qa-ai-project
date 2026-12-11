@@ -1,0 +1,3 @@
+SYNTHETIC EXAMPLE (not a real run)
+FAILED test_cart_boundaries[0-400]
+AssertionError: expected 400, received 201

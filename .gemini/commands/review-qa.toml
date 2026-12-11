@@ -1,0 +1,2 @@
+description = "Review tests"
+prompt = "Read only. Review {{args}} for assertions, isolation, selectors, negative coverage. Return severity, file:line, evidence and recommendation. Do not edit."

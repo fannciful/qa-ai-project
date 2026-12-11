@@ -1,0 +1,2 @@
+description = "Triage failure"
+prompt = "Activate failure-triage. Read {{args}} as evidence, distinguish simulated logs from real failures. Return Jira report with classification and confidence; do not invent facts."

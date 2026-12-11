@@ -1,0 +1,2 @@
+description = "Generate QA tests"
+prompt = "Activate test-design (and bdd-gherkin if relevant). Read app and existing tests. Implement parameterized tests in tests/api or tests/ui using repository rules. For the demonstration refactor all existing five API cases and add non-integer cases if missing. Run pytest and report actual changes. Requirement: {{args}}"

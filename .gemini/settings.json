@@ -1,0 +1,45 @@
+{
+  "experimental": {
+    "enableAgents": true
+  },
+  "hooks": {
+    "BeforeTool": [
+      {
+        "hooks": [
+          {
+            "name": "security",
+            "type": "command",
+            "command": "\"$GEMINI_PROJECT_DIR/.venv/bin/python\" \"$GEMINI_PROJECT_DIR/.gemini/hooks/guard.py\" security",
+            "timeout": 150000
+          }
+        ],
+        "matcher": "write_file|replace|run_shell_command"
+      }
+    ],
+    "AfterTool": [
+      {
+        "hooks": [
+          {
+            "name": "quality",
+            "type": "command",
+            "command": "\"$GEMINI_PROJECT_DIR/.venv/bin/python\" \"$GEMINI_PROJECT_DIR/.gemini/hooks/guard.py\" quality",
+            "timeout": 150000
+          }
+        ],
+        "matcher": "write_file|replace"
+      }
+    ],
+    "AfterAgent": [
+      {
+        "hooks": [
+          {
+            "name": "verify",
+            "type": "command",
+            "command": "\"$GEMINI_PROJECT_DIR/.venv/bin/python\" \"$GEMINI_PROJECT_DIR/.gemini/hooks/guard.py\" verify",
+            "timeout": 150000
+          }
+        ]
+      }
+    ]
+  }
+}

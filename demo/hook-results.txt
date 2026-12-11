@@ -1,0 +1,6 @@
+block_secrets.py: exit=2
+Potential secret blocked
+
+lint_and_check.py: exit=2
+Forbidden sleep in UI code
+

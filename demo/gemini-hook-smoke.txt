@@ -1,0 +1,3 @@
+Security: Potential secret blocked
+Quality: Forbidden sleep in UI code
+Verification hook requires installed project dependencies.
